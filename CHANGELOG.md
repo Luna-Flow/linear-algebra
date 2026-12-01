@@ -6,6 +6,10 @@ points; older release history lives in this file.
 
 ## Unreleased
 
+### Changed
+
+- The publish workflow calls the shared `moon-publish.yml` of `Luna-Flow/.github` at `@v1` with `bash ./run_test.sh --frozen` as its test command. It now takes a `release_version` input that must equal `moon.mod`, and a `dry_run` input that stops after `moon publish --dry-run`.
+
 ## 0.5.3 - 2026-11-12
 
 ### Changed
