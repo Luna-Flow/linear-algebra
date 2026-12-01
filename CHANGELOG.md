@@ -9,6 +9,7 @@ points; older release history lives in this file.
 ### Changed
 
 - The publish workflow calls the shared `moon-publish.yml` of `Luna-Flow/.github` at `@v1` with `bash ./run_test.sh --frozen` as its test command. It now takes a `release_version` input that must equal `moon.mod`, and a `dry_run` input that stops after `moon publish --dry-run`.
+- The repository's own issue templates are removed; the organisation templates of `Luna-Flow/.github` apply (two of the old ones, `refactor_request.md` and `test_request.md`, lacked the opening `---` of their front matter and were not shown).
 
 ## 0.5.3 - 2026-11-12
 
